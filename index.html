@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 1 Year Anniversary 💜</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#1a002d,#4b0082,#7b2cbf);
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+background:url("https://www.transparenttextures.com/patterns/stardust.png");
+animation:moveStars 40s linear infinite;
+opacity:0.4;
+}
+
+@keyframes moveStars{
+from{transform:translateY(0);}
+to{transform:translateY(-500px);}
+}
+
+.container{
+position:relative;
+z-index:10;
+padding:20px;
+max-width:800px;
+}
+
+h1{
+font-size:3rem;
+color:#f3d1ff;
+margin-bottom:20px;
+}
+
+button{
+padding:15px 35px;
+font-size:1.2rem;
+border:none;
+border-radius:50px;
+cursor:pointer;
+background:#d291ff;
+color:white;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+#message{
+margin-top:30px;
+font-size:1.3rem;
+line-height:2;
+display:none;
+}
+
+.line{
+opacity:0;
+animation:fadeIn 1s forwards;
+}
+
+@keyframes fadeIn{
+to{
+opacity:1;
+}
+}
+
+.heart{
+position:fixed;
+font-size:24px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:1;
+}
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+
+<h1>💜 Happy 1 Year Anniversary 💜</h1>
+
+<h2> LaMin Swe × Hkwn Bu hpauje </h2>
+
+<img src="bear.jpg" alt="Our Love"
+style="
+width:280px;
+max-width:90%;
+border-radius:20px;
+margin-top:20px;
+box-shadow:0 0 25px rgba(255,255,255,0.3);
+"> 
+
+<br>
+
+<div style="
+margin-top:20px;
+padding:15px;
+background:rgba(255,255,255,0.1);
+border-radius:15px;
+backdrop-filter:blur(5px);
+">
+
+<h3>💜 Our Love Story 💜</h3>
+
+<p>📅 25 June 2025</p>
+<p>✨ The Day We Fell In Love</p>
+
+<p style="font-size:25px;">⬇</p>
+
+<p>📅 25 June 2026</p>
+<p>🎉 Happy 1 Year Anniversary</p>
+
+<p style="font-size:25px;">⬇</p>
+
+<p>♾️ Forever Together ♾️</p>
+
+</div>
+
+<button onclick="openGift()">🎁 Open My Gift</button>
+
+<div id="message"></div>
+
+</div>
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+const lines = [
+
+"💜 ကချင်မရေ... 💜",
+
+"ဒီနေ့ကစပြီး ငါတို့ရဲ့ ပိုပျော်ရွှင်စရာကောင်းတဲ့ နေ့ရက်တွေကို အတူတူ ဖြတ်သန်းကြရအောင်။",
+
+"နင်ဆိုးသည်ဖြစ်စေ ကောင်းသည်ဖြစ်စေ ငါနင့်အပေါ် ဘယ်တော့မှ အပြစ်မမြင်ပါဘူး။",
+
+"အရင်က ငါနင့်အပေါ် မကောင်းခဲ့တာတွေရှိရင်လည်း အခုထက်ပိုကောင်းတဲ့ လူတစ်ယောက်ဖြစ်အောင် ငါအစွမ်းကုန် ကြိုးစားသွားမှာပါ။",
+
+"နင်အားကိုးရတဲ့ ယောက်ျားတစ်ယောက်အဖြစ် နင့်မျက်စိရှေ့မှာတင် ငါပိုပြီးတော်လာစေရမယ်။",
+
+"တခြားဘယ်ယောက်ျားတွေထက်မဆို နင့်အမြင်မှာ ငါက ပိုတော်တဲ့လူတစ်ယောက် ဖြစ်နေစေရမယ်လို့ ကတိပေးပါတယ်။",
+
+"အခုလောလောဆယ် နင့်အနားမှာ ရှိမနေနိုင်သေးပေမဲ့ တစ်ချိန်ကျရင်တော့ နင့်အနားကနေ ဘယ်တော့မှ ထွက်မသွားဘဲ တစ်သက်လုံး အတူရှိနေနိုင်အောင် ငါကြိုးစားမယ်။",
+
+"နင့်စိတ်ထဲမှာ အားငယ်တာ သိမ်ငယ်တာမျိုးတွေ မဖြစ်စေရအောင်လည်း ငါအမြဲ စောင့်ရှောက်ပေးသွားမယ်နော်။",
+
+"💜 အရမ်းချစ်တယ် 💜",
+
+"💜 Happy 1 Year Anniversary ပါ ကချင်မလေးရေ 💜",
+
+"♾️ Forever Together ♾️",
+
+"❤️ LaMin Swe ❤️"
+
+];
+
+function openGift(){
+
+document.querySelector("button").style.display="none";
+
+document.getElementById("music").play();
+
+const message=document.getElementById("message");
+message.style.display="block";
+
+lines.forEach((text,index)=>{
+
+setTimeout(()=>{
+
+const p=document.createElement("p");
+p.classList.add("line");
+p.innerHTML=text;
+
+message.appendChild(p);
+
+},index*3000);
+
+});
+
+createHearts();
+
+}
+
+function createHearts(){
+
+setInterval(()=>{
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="💜";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(20+Math.random()*30)+"px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>heart.remove(),6000);
+
+},300);
+
+}
+
+</script>
+
+</body>
+</html>
